@@ -1,1 +1,6 @@
-Welcome to the mcpp wiki!
+# Official mcpp Wiki
+mcpp is a [Minecraft function](https://minecraft.gamepedia.com/Function) preprocessor, which makes working in Minecraft functions more easier.
+
+The wiki contains everything you need to know in order to get started programming in mcpp
+
+To get started, read the tutorial [here](https://github.com/thelennylord/mcpp/wiki/Setting-Up).
