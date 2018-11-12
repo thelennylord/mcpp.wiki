@@ -5,9 +5,10 @@ npm i -g mcpp
 ```
 **Every new command to be executed must be on a new line as mcpp doesn't support multiple commands on the same line.**
 
-# If statements
+# If/else statements
+mcpp converts the if statements to be compatible with Minecraft functions.
+
 If statements executes only when the given condition is true
-mcpp converts it's if statements to be compatible with Minecraft functions.
 
 ## Example
 ```
@@ -15,18 +16,31 @@ if (block ~ ~-1 ~ grass_block as @a at @s) {
     say I am on a grass block
 }
 ```
+The else statement executes when the given condition is false.
+
+## Example
+```
+if (entity @e[type=cow]) {
+    say There are cows!
+} else {
+    say There are no cows!
+}
+```
 
 ## Syntax
 The **if** should be lowercased and should have spacing between `if (` and `) }`
-To end the if statement, place the `}` bracket on a new line
+To end the if statement, place the `}` bracket on a new line. The **else** should be lowered case and be written as `} else {` and ending the else statement is same as the if statement.
+
 ```
 if (condition) {
     code to be executed if condition is true
+} else {
+    code to be executed if condition is false   
 }
 ```
-When writing the condition in if statements, the conditions follow the pattern of `execute if..` in Minecraft. So, if you want to see if a player is under a block, add the `as @a at @s` at the last of the condition or else the code will break.
 
-Currently, if statements do not support `else` and it is an upcoming feature.
+When writing the condition in if statements, the conditions follow the pattern of `execute if..` in Minecraft. So, if you want to see if a player is under a block, add the `as @a at @s` at the last of the condition or else the code will break.
+The same rule applies for the `else` statement
 
 # Functions
 mcpp functions (not to be confused with Minecraft functions) is a block of code which is designed to perform a particular task. mcpp function is executed when something calls it. **Functions at the moment, do not support parameters and return statement** and these features will be added soon.
