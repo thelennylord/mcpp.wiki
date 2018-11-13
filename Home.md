@@ -4,3 +4,5 @@ mcpp is a [Minecraft function](https://minecraft.gamepedia.com/Function) preproc
 The wiki contains everything you need to know in order to get started programming in mcpp
 
 To get started, read the tutorial [here](https://github.com/thelennylord/mcpp/wiki/Setting-Up).
+
+If you need more assistant which the documentation cannot cover or have queries, join our [Discord](https://discord.gg/zpAcaNe) server.

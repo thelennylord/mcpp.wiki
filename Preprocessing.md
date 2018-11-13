@@ -32,5 +32,5 @@ The name value can be set to the name of your datapack and the description can b
 
 Congrats! You have learnt everything about mcpp, now go ahead and start programming in mcpp. If you encounter any bugs, report them [here](https://www.github.com/thelennylord/mcpp/issues).
 
-If you do not understand about mcpp and need help in understanding, you can contact me on Discord by joining the [server](https://discord.gg/EK576QQ).
+If you do not understand about mcpp and need help in understanding, you can contact me on Discord by joining the [server](https://discord.gg/zpAcaNe).
 
