@@ -129,6 +129,27 @@ Wrong:
 give @a dirt # This is a comment
 ```
 
+# Variables
+Variables in mcpp store numbers and strings for you and can be called to return its given value.
+Currently, variables are of one type - `local`
+
+## Syntax
+In the below example, you are setting the variable `name` to the value `value`
+```
+local name = value
+```
+
+To call a variable's value, you have to do
+```
+$name
+```
+
+In the compiler, the `$name` will be replaced by the value of the variable `name` you set before.
+
+**You cannot change the value of a variable once it has been declared.**
+
+#
+
 Now you have basic understanding of some features of mcpp, let's learn about **property**, which is defined by `@`
 
 [Next](https://github.com/thelennylord/mcpp/wiki/Property)
