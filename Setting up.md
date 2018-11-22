@@ -39,18 +39,20 @@ if (entity @e[type=cow]) {
 
 ## Syntax
 The **if** should be lowercased and should have spacing between `if (` and `) }`
-To end the if statement, place the `}` bracket on a new line. The **else** should be lowered case and be written as `} else {` and ending the else statement is same as the if statement. For **elseif**, its `} elseif (condition) {` and ending the statement is same as the others.
+To end the if statement, place the `}` bracket on a new line. The **else** should be lowered case and be written as `} else {` and ending the else statement is same as the if statement. For **elseif**, its `} elseif ([selector] condition) {` and ending the statement is same as the others. 
+
+The `if` statement adds the ability to add selectors to the condition for testing conditions against specific users. To call a selector in the condition, it has to be contained in square brackets `[ ]` which should be located before the condition. (Refer to the syntax for examples). Use of selectors is optional.
 
 ### Syntax for if statement
 ```
-if (condition) {
+if ([selector] condition) {
     code to be executed if condition is true
 }
 ```
 
 ### Syntax for if and else statement
 ```
-if (condition) {
+if ([selector] condition) {
     code to be executed if condition is true
 } else {
     code to be executed if condition is false
@@ -59,17 +61,16 @@ if (condition) {
 
 ### Syntax for if , elseif and else statement
 ```
-if (condition) {
+if ([selector1] condition) {
     code to be executed if condition1 is true
-} elseif (condition2) {
+} elseif ([selector2] condition2) {
     code to be executed if condition1 is false and condition2 is true
 } else {
     code to be executed if condition1 and condition2 are false
 }
 ```
 
-When writing the condition in if statements, the conditions follow the pattern of `execute if..` in Minecraft. So, if you want to see if a player is under a block, add the `as @a at @s` at the last of the condition or else the code will break.
-The same rule applies for the `else` statement but instead uses `execute unless..`
+When writing the condition in if statements, the conditions follow the pattern of `execute if..` in Minecraft. The same rule applies for the `else` statement but instead uses `execute unless..`.
 
 # Functions
 mcpp functions (not to be confused with Minecraft functions) is a block of code which is designed to perform a particular task. mcpp function is executed when something calls it. **Functions at the moment, do not support parameters and return statement** and these features will be added soon.
